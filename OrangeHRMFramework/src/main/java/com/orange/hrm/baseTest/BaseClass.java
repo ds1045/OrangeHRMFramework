@@ -59,6 +59,11 @@ public class BaseClass {
 	        Map<String, Object> prefs = new HashMap<>();
 	        prefs.put("profile.password_manager_leak_detection", false);
 	        options.setExperimentalOption("prefs", prefs);
+	        options.addArguments("--window-size=1920,1080");
+	        options.addArguments("--start-maximized");
+	        options.addArguments("--disable-gpu");
+	        options.addArguments("--no-sandbox");
+	        options.addArguments("--disable-dev-shm-usage");
 	        driver = new ChromeDriver(options);
 	    } else if (BROWSER.equalsIgnoreCase("edge")) {
 	        driver = new EdgeDriver();
@@ -69,6 +74,11 @@ public class BaseClass {
 	        Map<String, Object> prefs = new HashMap<>();
 	        prefs.put("profile.password_manager_leak_detection", false);
 	        options.setExperimentalOption("prefs", prefs);
+	        options.addArguments("--window-size=1920,1080");
+	        options.addArguments("--start-maximized");
+	        options.addArguments("--disable-gpu");
+	        options.addArguments("--no-sandbox");
+	        options.addArguments("--disable-dev-shm-usage");
 	        driver = new ChromeDriver(options);
 	    }
 	    sdriver = driver;
