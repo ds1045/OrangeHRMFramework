@@ -1,0 +1,544 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testng-results ignored="0" total="8" passed="6" failed="2" skipped="0">
+  <reporter-output>
+    <line>
+      <![CDATA[Report Configuration]]>
+    </line>
+    <line>
+      <![CDATA[==Connect to DB, Report Config==]]>
+    </line>
+    <line>
+      <![CDATA[==Pre Conditions==]]>
+    </line>
+    <line>
+      <![CDATA[==Launch the Browser==]]>
+    </line>
+    <line>
+      <![CDATA[==Login to the application==]]>
+    </line>
+    <line>
+      <![CDATA[====<addEmployeeeInPIMTest>==SUCCESS==]]>
+    </line>
+    <line>
+      <![CDATA[==Logout of the application==]]>
+    </line>
+    <line>
+      <![CDATA[==Login to the application==]]>
+    </line>
+    <line>
+      <![CDATA[==Logout of the application==]]>
+    </line>
+    <line>
+      <![CDATA[==Login to the application==]]>
+    </line>
+    <line>
+      <![CDATA[====<addEmployeeInAdminTest>==SUCCESS==]]>
+    </line>
+    <line>
+      <![CDATA[==Logout of the application==]]>
+    </line>
+    <line>
+      <![CDATA[==Close the Browser==]]>
+    </line>
+    <line>
+      <![CDATA[==Launch the Browser==]]>
+    </line>
+    <line>
+      <![CDATA[==Login to the application==]]>
+    </line>
+    <line>
+      <![CDATA[====<addCandidateInRecruitmentTest>==SUCCESS==]]>
+    </line>
+    <line>
+      <![CDATA[==Logout of the application==]]>
+    </line>
+    <line>
+      <![CDATA[==Login to the application==]]>
+    </line>
+    <line>
+      <![CDATA[==Logout of the application==]]>
+    </line>
+    <line>
+      <![CDATA[==Close the Browser==]]>
+    </line>
+    <line>
+      <![CDATA[==Launch the Browser==]]>
+    </line>
+    <line>
+      <![CDATA[==Login to the application==]]>
+    </line>
+    <line>
+      <![CDATA[====<addTerminationReasonTest>==SUCCESS==]]>
+    </line>
+    <line>
+      <![CDATA[==Logout of the application==]]>
+    </line>
+    <line>
+      <![CDATA[==Close the Browser==]]>
+    </line>
+    <line>
+      <![CDATA[==Launch the Browser==]]>
+    </line>
+    <line>
+      <![CDATA[==Login to the application==]]>
+    </line>
+    <line>
+      <![CDATA[====<editMyInfoTest>==SUCCESS==]]>
+    </line>
+    <line>
+      <![CDATA[==Logout of the application==]]>
+    </line>
+    <line>
+      <![CDATA[==Close the Browser==]]>
+    </line>
+    <line>
+      <![CDATA[==Launch the Browser==]]>
+    </line>
+    <line>
+      <![CDATA[==Login to the application==]]>
+    </line>
+    <line>
+      <![CDATA[====<postInBuzzTest>==SUCCESS==]]>
+    </line>
+    <line>
+      <![CDATA[==Logout of the application==]]>
+    </line>
+    <line>
+      <![CDATA[==Close the Browser==]]>
+    </line>
+    <line>
+      <![CDATA[==Post Conditions==]]>
+    </line>
+    <line>
+      <![CDATA[==Close the DB, Report Backup==]]>
+    </line>
+  </reporter-output>
+  <suite started-at="2026-02-02T19:08:09 IST" name="Suite" finished-at="2026-02-02T19:12:54 IST" duration-ms="284773">
+    <groups>
+      <group name="regressionTest">
+        <method signature="PostInBuzzTest.postInBuzzTest()[pri:0, instance:com.orange.hrm.buzztest.PostInBuzzTest@7770f470]" name="postInBuzzTest" class="com.orange.hrm.buzztest.PostInBuzzTest"/>
+        <method signature="AddInRecruitmentTest.addVacancyInRecruitmentTest()[pri:0, instance:com.orange.hrm.recruitmenttest.AddInRecruitmentTest@544fa968]" name="addVacancyInRecruitmentTest" class="com.orange.hrm.recruitmenttest.AddInRecruitmentTest"/>
+        <method signature="AddTerminationReasonTest.addTerminationReasonTest()[pri:0, instance:com.orange.hrm.terminationtest.AddTerminationReasonTest@247bddad]" name="addTerminationReasonTest" class="com.orange.hrm.terminationtest.AddTerminationReasonTest"/>
+        <method signature="AddEmployeeTest.addEmployeeeInPIMTest()[pri:1, instance:com.orange.hrm.addemptest.AddEmployeeTest@8297b3a]" name="addEmployeeeInPIMTest" class="com.orange.hrm.addemptest.AddEmployeeTest"/>
+        <method signature="AddEmployeeTest.addEmployeeInPIMAssignedUserRoleInAdminTest()[pri:2, instance:com.orange.hrm.addemptest.AddEmployeeTest@8297b3a]" name="addEmployeeInPIMAssignedUserRoleInAdminTest" class="com.orange.hrm.addemptest.AddEmployeeTest"/>
+      </group> <!-- regressionTest -->
+      <group name="smokeTest">
+        <method signature="EditMyInfoDetailsTest.editMyInfoTest()[pri:0, instance:com.orange.hrm.editmyindodetailstest.EditMyInfoDetailsTest@d35dea7]" name="editMyInfoTest" class="com.orange.hrm.editmyindodetailstest.EditMyInfoDetailsTest"/>
+        <method signature="AddInRecruitmentTest.addCandidateInRecruitmentTest()[pri:0, instance:com.orange.hrm.recruitmenttest.AddInRecruitmentTest@544fa968]" name="addCandidateInRecruitmentTest" class="com.orange.hrm.recruitmenttest.AddInRecruitmentTest"/>
+        <method signature="AddEmployeeTest.addEmployeeeInPIMTest()[pri:1, instance:com.orange.hrm.addemptest.AddEmployeeTest@8297b3a]" name="addEmployeeeInPIMTest" class="com.orange.hrm.addemptest.AddEmployeeTest"/>
+        <method signature="AddEmployeeTest.addEmployeeInAdminTest()[pri:3, instance:com.orange.hrm.addemptest.AddEmployeeTest@8297b3a]" name="addEmployeeInAdminTest" class="com.orange.hrm.addemptest.AddEmployeeTest"/>
+      </group> <!-- smokeTest -->
+    </groups>
+    <test started-at="2026-02-02T19:08:09 IST" name="Test" finished-at="2026-02-02T19:12:54 IST" duration-ms="284773">
+      <class name="com.orange.hrm.terminationtest.AddTerminationReasonTest">
+        <test-method is-config="true" signature="configBC()[pri:0, instance:com.orange.hrm.terminationtest.AddTerminationReasonTest@247bddad]" started-at="2026-02-02T19:11:11 IST" name="configBC" finished-at="2026-02-02T19:11:12 IST" duration-ms="1044" status="PASS">
+          <reporter-output>
+            <line>
+              <![CDATA[==Launch the Browser==]]>
+            </line>
+          </reporter-output>
+        </test-method> <!-- configBC -->
+        <test-method is-config="true" signature="configBM()[pri:0, instance:com.orange.hrm.terminationtest.AddTerminationReasonTest@247bddad]" started-at="2026-02-02T19:11:12 IST" name="configBM" finished-at="2026-02-02T19:11:22 IST" duration-ms="10026" status="PASS">
+          <reporter-output>
+            <line>
+              <![CDATA[==Login to the application==]]>
+            </line>
+          </reporter-output>
+        </test-method> <!-- configBM -->
+        <test-method signature="addTerminationReasonTest()[pri:0, instance:com.orange.hrm.terminationtest.AddTerminationReasonTest@247bddad]" started-at="2026-02-02T19:11:22 IST" name="addTerminationReasonTest" finished-at="2026-02-02T19:11:52 IST" duration-ms="29346" status="PASS">
+          <reporter-output>
+            <line>
+              <![CDATA[====<addTerminationReasonTest>==SUCCESS==]]>
+            </line>
+          </reporter-output>
+        </test-method> <!-- addTerminationReasonTest -->
+        <test-method is-config="true" signature="configAM()[pri:0, instance:com.orange.hrm.terminationtest.AddTerminationReasonTest@247bddad]" started-at="2026-02-02T19:11:52 IST" name="configAM" finished-at="2026-02-02T19:11:55 IST" duration-ms="3419" status="PASS">
+          <reporter-output>
+            <line>
+              <![CDATA[==Logout of the application==]]>
+            </line>
+          </reporter-output>
+        </test-method> <!-- configAM -->
+        <test-method is-config="true" signature="configAC()[pri:0, instance:com.orange.hrm.terminationtest.AddTerminationReasonTest@247bddad]" started-at="2026-02-02T19:11:55 IST" name="configAC" finished-at="2026-02-02T19:11:55 IST" duration-ms="482" status="PASS">
+          <reporter-output>
+            <line>
+              <![CDATA[==Close the Browser==]]>
+            </line>
+          </reporter-output>
+        </test-method> <!-- configAC -->
+      </class> <!-- com.orange.hrm.terminationtest.AddTerminationReasonTest -->
+      <class name="com.orange.hrm.editmyindodetailstest.EditMyInfoDetailsTest">
+        <test-method is-config="true" signature="configBC()[pri:0, instance:com.orange.hrm.editmyindodetailstest.EditMyInfoDetailsTest@d35dea7]" started-at="2026-02-02T19:11:55 IST" name="configBC" finished-at="2026-02-02T19:11:57 IST" duration-ms="1133" status="PASS">
+          <reporter-output>
+            <line>
+              <![CDATA[==Launch the Browser==]]>
+            </line>
+          </reporter-output>
+        </test-method> <!-- configBC -->
+        <test-method is-config="true" signature="configBM()[pri:0, instance:com.orange.hrm.editmyindodetailstest.EditMyInfoDetailsTest@d35dea7]" started-at="2026-02-02T19:11:57 IST" name="configBM" finished-at="2026-02-02T19:12:05 IST" duration-ms="8543" status="PASS">
+          <reporter-output>
+            <line>
+              <![CDATA[==Login to the application==]]>
+            </line>
+          </reporter-output>
+        </test-method> <!-- configBM -->
+        <test-method signature="editMyInfoTest()[pri:0, instance:com.orange.hrm.editmyindodetailstest.EditMyInfoDetailsTest@d35dea7]" started-at="2026-02-02T19:12:05 IST" name="editMyInfoTest" finished-at="2026-02-02T19:12:33 IST" duration-ms="28257" status="PASS">
+          <reporter-output>
+            <line>
+              <![CDATA[====<editMyInfoTest>==SUCCESS==]]>
+            </line>
+          </reporter-output>
+        </test-method> <!-- editMyInfoTest -->
+        <test-method is-config="true" signature="configAM()[pri:0, instance:com.orange.hrm.editmyindodetailstest.EditMyInfoDetailsTest@d35dea7]" started-at="2026-02-02T19:12:33 IST" name="configAM" finished-at="2026-02-02T19:12:35 IST" duration-ms="1721" status="PASS">
+          <reporter-output>
+            <line>
+              <![CDATA[==Logout of the application==]]>
+            </line>
+          </reporter-output>
+        </test-method> <!-- configAM -->
+        <test-method is-config="true" signature="configAC()[pri:0, instance:com.orange.hrm.editmyindodetailstest.EditMyInfoDetailsTest@d35dea7]" started-at="2026-02-02T19:12:35 IST" name="configAC" finished-at="2026-02-02T19:12:35 IST" duration-ms="321" status="PASS">
+          <reporter-output>
+            <line>
+              <![CDATA[==Close the Browser==]]>
+            </line>
+          </reporter-output>
+        </test-method> <!-- configAC -->
+      </class> <!-- com.orange.hrm.editmyindodetailstest.EditMyInfoDetailsTest -->
+      <class name="com.orange.hrm.recruitmenttest.AddInRecruitmentTest">
+        <test-method is-config="true" signature="configBC()[pri:0, instance:com.orange.hrm.recruitmenttest.AddInRecruitmentTest@544fa968]" started-at="2026-02-02T19:09:39 IST" name="configBC" finished-at="2026-02-02T19:09:40 IST" duration-ms="1097" status="PASS">
+          <reporter-output>
+            <line>
+              <![CDATA[==Launch the Browser==]]>
+            </line>
+          </reporter-output>
+        </test-method> <!-- configBC -->
+        <test-method is-config="true" signature="configBM()[pri:0, instance:com.orange.hrm.recruitmenttest.AddInRecruitmentTest@544fa968]" started-at="2026-02-02T19:09:40 IST" name="configBM" finished-at="2026-02-02T19:09:47 IST" duration-ms="6964" status="PASS">
+          <reporter-output>
+            <line>
+              <![CDATA[==Login to the application==]]>
+            </line>
+          </reporter-output>
+        </test-method> <!-- configBM -->
+        <test-method signature="addCandidateInRecruitmentTest()[pri:0, instance:com.orange.hrm.recruitmenttest.AddInRecruitmentTest@544fa968]" started-at="2026-02-02T19:09:47 IST" name="addCandidateInRecruitmentTest" finished-at="2026-02-02T19:10:10 IST" duration-ms="23186" status="PASS">
+          <reporter-output>
+            <line>
+              <![CDATA[====<addCandidateInRecruitmentTest>==SUCCESS==]]>
+            </line>
+          </reporter-output>
+        </test-method> <!-- addCandidateInRecruitmentTest -->
+        <test-method is-config="true" signature="configAM()[pri:0, instance:com.orange.hrm.recruitmenttest.AddInRecruitmentTest@544fa968]" started-at="2026-02-02T19:10:10 IST" name="configAM" finished-at="2026-02-02T19:10:12 IST" duration-ms="1744" status="PASS">
+          <reporter-output>
+            <line>
+              <![CDATA[==Logout of the application==]]>
+            </line>
+          </reporter-output>
+        </test-method> <!-- configAM -->
+        <test-method is-config="true" signature="configBM()[pri:0, instance:com.orange.hrm.recruitmenttest.AddInRecruitmentTest@544fa968]" started-at="2026-02-02T19:10:12 IST" name="configBM" finished-at="2026-02-02T19:10:14 IST" duration-ms="2210" status="PASS">
+          <reporter-output>
+            <line>
+              <![CDATA[==Login to the application==]]>
+            </line>
+          </reporter-output>
+        </test-method> <!-- configBM -->
+        <test-method signature="addVacancyInRecruitmentTest()[pri:0, instance:com.orange.hrm.recruitmenttest.AddInRecruitmentTest@544fa968]" started-at="2026-02-02T19:10:14 IST" name="addVacancyInRecruitmentTest" finished-at="2026-02-02T19:11:09 IST" duration-ms="55168" status="FAIL">
+          <exception class="org.openqa.selenium.NoSuchElementException">
+            <message>
+              <![CDATA[no such element: Unable to locate element: {"method":"xpath","selector":"//span[contains(.,'Record Found')]"}
+  (Session info: chrome=144.0.7559.98)
+For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#nosuchelementexception
+Build info: version: '4.39.0', revision: '126f156aee'
+System info: os.name: 'Windows 11', os.arch: 'amd64', os.version: '10.0', java.version: '21.0.8'
+Driver info: org.openqa.selenium.chrome.ChromeDriver
+Command: [63c4006a99505628c04ebbf0ac6fe5fc, findElement {using=xpath, value=//span[contains(.,'Record Found')]}]
+Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 144.0.7559.98, chrome: {chromedriverVersion: 144.0.7559.109 (6a8d5e49388..., userDataDir: C:\Users\lenovo\AppData\Loc...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:65168}, goog:processID: 9228, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:65168/devtoo..., se:cdpVersion: 144.0.7559.98, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Session ID: 63c4006a99505628c04ebbf0ac6fe5fc]]>
+            </message>
+            <full-stacktrace>
+              <![CDATA[org.openqa.selenium.NoSuchElementException: no such element: Unable to locate element: {"method":"xpath","selector":"//span[contains(.,'Record Found')]"}
+  (Session info: chrome=144.0.7559.98)
+For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#nosuchelementexception
+Build info: version: '4.39.0', revision: '126f156aee'
+System info: os.name: 'Windows 11', os.arch: 'amd64', os.version: '10.0', java.version: '21.0.8'
+Driver info: org.openqa.selenium.chrome.ChromeDriver
+Command: [63c4006a99505628c04ebbf0ac6fe5fc, findElement {using=xpath, value=//span[contains(.,'Record Found')]}]
+Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 144.0.7559.98, chrome: {chromedriverVersion: 144.0.7559.109 (6a8d5e49388..., userDataDir: C:\Users\lenovo\AppData\Loc...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:65168}, goog:processID: 9228, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:65168/devtoo..., se:cdpVersion: 144.0.7559.98, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Session ID: 63c4006a99505628c04ebbf0ac6fe5fc
+at java.base/jdk.internal.reflect.DirectConstructorHandleAccessor.newInstance(DirectConstructorHandleAccessor.java:62)
+at java.base/java.lang.reflect.Constructor.newInstanceWithCaller(Constructor.java:502)
+at java.base/java.lang.reflect.Constructor.newInstance(Constructor.java:486)
+at org.openqa.selenium.remote.ErrorCodec.decode(ErrorCodec.java:167)
+at org.openqa.selenium.remote.codec.w3c.W3CHttpResponseCodec.decode(W3CHttpResponseCodec.java:142)
+at org.openqa.selenium.remote.codec.w3c.W3CHttpResponseCodec.decode(W3CHttpResponseCodec.java:49)
+at org.openqa.selenium.remote.HttpCommandExecutor.execute(HttpCommandExecutor.java:215)
+at org.openqa.selenium.remote.service.DriverCommandExecutor.invokeExecute(DriverCommandExecutor.java:216)
+at org.openqa.selenium.remote.service.DriverCommandExecutor.execute(DriverCommandExecutor.java:174)
+at org.openqa.selenium.remote.RemoteWebDriver.execute(RemoteWebDriver.java:561)
+at org.openqa.selenium.remote.ElementLocation$ElementFinder$2.findElement(ElementLocation.java:166)
+at org.openqa.selenium.remote.ElementLocation.findElement(ElementLocation.java:60)
+at org.openqa.selenium.remote.RemoteWebDriver.findElement(RemoteWebDriver.java:384)
+at org.openqa.selenium.remote.RemoteWebDriver.findElement(RemoteWebDriver.java:378)
+at org.openqa.selenium.support.pagefactory.DefaultElementLocator.findElement(DefaultElementLocator.java:68)
+at org.openqa.selenium.support.pagefactory.internal.LocatingElementHandler.invoke(LocatingElementHandler.java:38)
+at jdk.proxy2/jdk.proxy2.$Proxy20.getText(Unknown Source)
+at com.orange.hrm.objectrepositoryutility.RecruitmentPage.verifyVacancy(RecruitmentPage.java:137)
+at com.orange.hrm.recruitmenttest.AddInRecruitmentTest.addVacancyInRecruitmentTest(AddInRecruitmentTest.java:57)
+at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
+at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:141)
+at org.testng.internal.invokers.TestInvoker.invokeMethod(TestInvoker.java:687)
+at org.testng.internal.invokers.TestInvoker.invokeTestMethod(TestInvoker.java:230)
+at org.testng.internal.invokers.MethodRunner.runInSequence(MethodRunner.java:63)
+at org.testng.internal.invokers.TestInvoker$MethodInvocationAgent.invoke(TestInvoker.java:995)
+at org.testng.internal.invokers.TestInvoker.invokeTestMethods(TestInvoker.java:203)
+at org.testng.internal.invokers.TestMethodWorker.invokeTestMethods(TestMethodWorker.java:154)
+at org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:134)
+at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+at org.testng.TestRunner.privateRun(TestRunner.java:741)
+at org.testng.TestRunner.run(TestRunner.java:616)
+at org.testng.SuiteRunner.runTest(SuiteRunner.java:421)
+at org.testng.SuiteRunner.runSequentially(SuiteRunner.java:413)
+at org.testng.SuiteRunner.privateRun(SuiteRunner.java:373)
+at org.testng.SuiteRunner.run(SuiteRunner.java:312)
+at org.testng.SuiteRunnerWorker.runSuite(SuiteRunnerWorker.java:52)
+at org.testng.SuiteRunnerWorker.run(SuiteRunnerWorker.java:95)
+at org.testng.TestNG.runSuitesSequentially(TestNG.java:1274)
+at org.testng.TestNG.runSuitesLocally(TestNG.java:1208)
+at org.testng.TestNG.runSuites(TestNG.java:1112)
+at org.testng.TestNG.run(TestNG.java:1079)
+at org.testng.remote.AbstractRemoteTestNG.run(AbstractRemoteTestNG.java:115)
+at org.testng.remote.RemoteTestNG.initAndRun(RemoteTestNG.java:293)
+at org.testng.remote.RemoteTestNG.main(RemoteTestNG.java:91)
+]]>
+            </full-stacktrace>
+          </exception> <!-- org.openqa.selenium.NoSuchElementException -->
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- addVacancyInRecruitmentTest -->
+        <test-method is-config="true" signature="configAM()[pri:0, instance:com.orange.hrm.recruitmenttest.AddInRecruitmentTest@544fa968]" started-at="2026-02-02T19:11:09 IST" name="configAM" finished-at="2026-02-02T19:11:11 IST" duration-ms="1558" status="PASS">
+          <reporter-output>
+            <line>
+              <![CDATA[==Logout of the application==]]>
+            </line>
+          </reporter-output>
+        </test-method> <!-- configAM -->
+        <test-method is-config="true" signature="configAC()[pri:0, instance:com.orange.hrm.recruitmenttest.AddInRecruitmentTest@544fa968]" started-at="2026-02-02T19:11:11 IST" name="configAC" finished-at="2026-02-02T19:11:11 IST" duration-ms="344" status="PASS">
+          <reporter-output>
+            <line>
+              <![CDATA[==Close the Browser==]]>
+            </line>
+          </reporter-output>
+        </test-method> <!-- configAC -->
+      </class> <!-- com.orange.hrm.recruitmenttest.AddInRecruitmentTest -->
+      <class name="com.orange.hrm.buzztest.PostInBuzzTest">
+        <test-method is-config="true" signature="configBC()[pri:0, instance:com.orange.hrm.buzztest.PostInBuzzTest@7770f470]" started-at="2026-02-02T19:12:35 IST" name="configBC" finished-at="2026-02-02T19:12:36 IST" duration-ms="1027" status="PASS">
+          <reporter-output>
+            <line>
+              <![CDATA[==Launch the Browser==]]>
+            </line>
+          </reporter-output>
+        </test-method> <!-- configBC -->
+        <test-method is-config="true" signature="configBM()[pri:0, instance:com.orange.hrm.buzztest.PostInBuzzTest@7770f470]" started-at="2026-02-02T19:12:36 IST" name="configBM" finished-at="2026-02-02T19:12:42 IST" duration-ms="5583" status="PASS">
+          <reporter-output>
+            <line>
+              <![CDATA[==Login to the application==]]>
+            </line>
+          </reporter-output>
+        </test-method> <!-- configBM -->
+        <test-method signature="postInBuzzTest()[pri:0, instance:com.orange.hrm.buzztest.PostInBuzzTest@7770f470]" started-at="2026-02-02T19:12:42 IST" name="postInBuzzTest" finished-at="2026-02-02T19:12:52 IST" duration-ms="10066" status="PASS">
+          <reporter-output>
+            <line>
+              <![CDATA[====<postInBuzzTest>==SUCCESS==]]>
+            </line>
+          </reporter-output>
+        </test-method> <!-- postInBuzzTest -->
+        <test-method is-config="true" signature="configAM()[pri:0, instance:com.orange.hrm.buzztest.PostInBuzzTest@7770f470]" started-at="2026-02-02T19:12:52 IST" name="configAM" finished-at="2026-02-02T19:12:54 IST" duration-ms="1600" status="PASS">
+          <reporter-output>
+            <line>
+              <![CDATA[==Logout of the application==]]>
+            </line>
+          </reporter-output>
+        </test-method> <!-- configAM -->
+        <test-method is-config="true" signature="configAC()[pri:0, instance:com.orange.hrm.buzztest.PostInBuzzTest@7770f470]" started-at="2026-02-02T19:12:54 IST" name="configAC" finished-at="2026-02-02T19:12:54 IST" duration-ms="363" status="PASS">
+          <reporter-output>
+            <line>
+              <![CDATA[==Close the Browser==]]>
+            </line>
+          </reporter-output>
+        </test-method> <!-- configAC -->
+      </class> <!-- com.orange.hrm.buzztest.PostInBuzzTest -->
+      <class name="com.orange.hrm.addemptest.AddEmployeeTest">
+        <test-method is-config="true" signature="configBS()[pri:0, instance:com.orange.hrm.addemptest.AddEmployeeTest@8297b3a]" started-at="2026-02-02T19:08:09 IST" name="configBS" finished-at="2026-02-02T19:08:09 IST" duration-ms="198" status="PASS">
+          <reporter-output>
+            <line>
+              <![CDATA[==Connect to DB, Report Config==]]>
+            </line>
+          </reporter-output>
+        </test-method> <!-- configBS -->
+        <test-method is-config="true" signature="configBT()[pri:0, instance:com.orange.hrm.addemptest.AddEmployeeTest@8297b3a]" started-at="2026-02-02T19:08:09 IST" name="configBT" finished-at="2026-02-02T19:08:09 IST" duration-ms="3" status="PASS">
+          <reporter-output>
+            <line>
+              <![CDATA[==Pre Conditions==]]>
+            </line>
+          </reporter-output>
+        </test-method> <!-- configBT -->
+        <test-method is-config="true" signature="configBC()[pri:0, instance:com.orange.hrm.addemptest.AddEmployeeTest@8297b3a]" started-at="2026-02-02T19:08:09 IST" name="configBC" finished-at="2026-02-02T19:08:11 IST" duration-ms="2038" status="PASS">
+          <reporter-output>
+            <line>
+              <![CDATA[==Launch the Browser==]]>
+            </line>
+          </reporter-output>
+        </test-method> <!-- configBC -->
+        <test-method is-config="true" signature="configBM()[pri:0, instance:com.orange.hrm.addemptest.AddEmployeeTest@8297b3a]" started-at="2026-02-02T19:08:11 IST" name="configBM" finished-at="2026-02-02T19:08:18 IST" duration-ms="6995" status="PASS">
+          <reporter-output>
+            <line>
+              <![CDATA[==Login to the application==]]>
+            </line>
+          </reporter-output>
+        </test-method> <!-- configBM -->
+        <test-method signature="addEmployeeeInPIMTest()[pri:1, instance:com.orange.hrm.addemptest.AddEmployeeTest@8297b3a]" started-at="2026-02-02T19:08:18 IST" name="addEmployeeeInPIMTest" finished-at="2026-02-02T19:08:40 IST" duration-ms="21665" status="PASS">
+          <reporter-output>
+            <line>
+              <![CDATA[====<addEmployeeeInPIMTest>==SUCCESS==]]>
+            </line>
+          </reporter-output>
+        </test-method> <!-- addEmployeeeInPIMTest -->
+        <test-method is-config="true" signature="configAM()[pri:0, instance:com.orange.hrm.addemptest.AddEmployeeTest@8297b3a]" started-at="2026-02-02T19:08:40 IST" name="configAM" finished-at="2026-02-02T19:08:44 IST" duration-ms="4084" status="PASS">
+          <reporter-output>
+            <line>
+              <![CDATA[==Logout of the application==]]>
+            </line>
+          </reporter-output>
+        </test-method> <!-- configAM -->
+        <test-method is-config="true" signature="configBM()[pri:0, instance:com.orange.hrm.addemptest.AddEmployeeTest@8297b3a]" started-at="2026-02-02T19:08:44 IST" name="configBM" finished-at="2026-02-02T19:08:47 IST" duration-ms="2979" status="PASS">
+          <reporter-output>
+            <line>
+              <![CDATA[==Login to the application==]]>
+            </line>
+          </reporter-output>
+        </test-method> <!-- configBM -->
+        <test-method signature="addEmployeeInPIMAssignedUserRoleInAdminTest()[pri:2, instance:com.orange.hrm.addemptest.AddEmployeeTest@8297b3a]" started-at="2026-02-02T19:08:47 IST" name="addEmployeeInPIMAssignedUserRoleInAdminTest" finished-at="2026-02-02T19:09:03 IST" duration-ms="15398" status="FAIL">
+          <exception class="org.openqa.selenium.ElementClickInterceptedException">
+            <message>
+              <![CDATA[element click intercepted: Element <label data-v-8e4757dc="" class="">...</label> is not clickable at point (785, 434). Other element would receive the click: <div data-v-d5bfe35b="" class="oxd-form-loader">...</div>
+  (Session info: chrome=144.0.7559.98)
+Build info: version: '4.39.0', revision: '126f156aee'
+System info: os.name: 'Windows 11', os.arch: 'amd64', os.version: '10.0', java.version: '21.0.8'
+Driver info: org.openqa.selenium.chrome.ChromeDriver
+Command: [25363ebd164a864ce82f9522da67041f, clickElement {id=f.92604F083E32F0ADC6743EA97BD08CD7.d.AF55315AB70BE7B2850C215CFEAB8B4F.e.197}]
+Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 144.0.7559.98, chrome: {chromedriverVersion: 144.0.7559.109 (6a8d5e49388..., userDataDir: C:\Users\lenovo\AppData\Loc...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:60656}, goog:processID: 13300, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:60656/devtoo..., se:cdpVersion: 144.0.7559.98, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Element: [[ChromeDriver: chrome on windows (25363ebd164a864ce82f9522da67041f)] -> xpath: //input[@type='checkbox']/..]
+Session ID: 25363ebd164a864ce82f9522da67041f]]>
+            </message>
+            <full-stacktrace>
+              <![CDATA[org.openqa.selenium.ElementClickInterceptedException: element click intercepted: Element <label data-v-8e4757dc="" class="">...</label> is not clickable at point (785, 434). Other element would receive the click: <div data-v-d5bfe35b="" class="oxd-form-loader">...</div>
+  (Session info: chrome=144.0.7559.98)
+Build info: version: '4.39.0', revision: '126f156aee'
+System info: os.name: 'Windows 11', os.arch: 'amd64', os.version: '10.0', java.version: '21.0.8'
+Driver info: org.openqa.selenium.chrome.ChromeDriver
+Command: [25363ebd164a864ce82f9522da67041f, clickElement {id=f.92604F083E32F0ADC6743EA97BD08CD7.d.AF55315AB70BE7B2850C215CFEAB8B4F.e.197}]
+Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 144.0.7559.98, chrome: {chromedriverVersion: 144.0.7559.109 (6a8d5e49388..., userDataDir: C:\Users\lenovo\AppData\Loc...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:60656}, goog:processID: 13300, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:60656/devtoo..., se:cdpVersion: 144.0.7559.98, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Element: [[ChromeDriver: chrome on windows (25363ebd164a864ce82f9522da67041f)] -> xpath: //input[@type='checkbox']/..]
+Session ID: 25363ebd164a864ce82f9522da67041f
+at java.base/jdk.internal.reflect.DirectConstructorHandleAccessor.newInstance(DirectConstructorHandleAccessor.java:62)
+at java.base/java.lang.reflect.Constructor.newInstanceWithCaller(Constructor.java:502)
+at java.base/java.lang.reflect.Constructor.newInstance(Constructor.java:486)
+at org.openqa.selenium.remote.ErrorCodec.decode(ErrorCodec.java:167)
+at org.openqa.selenium.remote.codec.w3c.W3CHttpResponseCodec.decode(W3CHttpResponseCodec.java:142)
+at org.openqa.selenium.remote.codec.w3c.W3CHttpResponseCodec.decode(W3CHttpResponseCodec.java:49)
+at org.openqa.selenium.remote.HttpCommandExecutor.execute(HttpCommandExecutor.java:215)
+at org.openqa.selenium.remote.service.DriverCommandExecutor.invokeExecute(DriverCommandExecutor.java:216)
+at org.openqa.selenium.remote.service.DriverCommandExecutor.execute(DriverCommandExecutor.java:174)
+at org.openqa.selenium.remote.RemoteWebDriver.execute(RemoteWebDriver.java:561)
+at org.openqa.selenium.remote.RemoteWebElement.execute(RemoteWebElement.java:223)
+at org.openqa.selenium.remote.RemoteWebElement.click(RemoteWebElement.java:76)
+at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
+at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+at org.openqa.selenium.support.pagefactory.internal.LocatingElementHandler.invoke(LocatingElementHandler.java:51)
+at jdk.proxy2/jdk.proxy2.$Proxy20.click(Unknown Source)
+at com.orange.hrm.objectrepositoryutility.AddEmployeePage.addEmployee(AddEmployeePage.java:89)
+at com.orange.hrm.addemptest.AddEmployeeTest.addEmployeeInPIMAssignedUserRoleInAdminTest(AddEmployeeTest.java:59)
+at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
+at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:141)
+at org.testng.internal.invokers.TestInvoker.invokeMethod(TestInvoker.java:687)
+at org.testng.internal.invokers.TestInvoker.invokeTestMethod(TestInvoker.java:230)
+at org.testng.internal.invokers.MethodRunner.runInSequence(MethodRunner.java:63)
+at org.testng.internal.invokers.TestInvoker$MethodInvocationAgent.invoke(TestInvoker.java:995)
+at org.testng.internal.invokers.TestInvoker.invokeTestMethods(TestInvoker.java:203)
+at org.testng.internal.invokers.TestMethodWorker.invokeTestMethods(TestMethodWorker.java:154)
+at org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:134)
+at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+at org.testng.TestRunner.privateRun(TestRunner.java:741)
+at org.testng.TestRunner.run(TestRunner.java:616)
+at org.testng.SuiteRunner.runTest(SuiteRunner.java:421)
+at org.testng.SuiteRunner.runSequentially(SuiteRunner.java:413)
+at org.testng.SuiteRunner.privateRun(SuiteRunner.java:373)
+at org.testng.SuiteRunner.run(SuiteRunner.java:312)
+at org.testng.SuiteRunnerWorker.runSuite(SuiteRunnerWorker.java:52)
+at org.testng.SuiteRunnerWorker.run(SuiteRunnerWorker.java:95)
+at org.testng.TestNG.runSuitesSequentially(TestNG.java:1274)
+at org.testng.TestNG.runSuitesLocally(TestNG.java:1208)
+at org.testng.TestNG.runSuites(TestNG.java:1112)
+at org.testng.TestNG.run(TestNG.java:1079)
+at org.testng.remote.AbstractRemoteTestNG.run(AbstractRemoteTestNG.java:115)
+at org.testng.remote.RemoteTestNG.initAndRun(RemoteTestNG.java:293)
+at org.testng.remote.RemoteTestNG.main(RemoteTestNG.java:91)
+]]>
+            </full-stacktrace>
+          </exception> <!-- org.openqa.selenium.ElementClickInterceptedException -->
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- addEmployeeInPIMAssignedUserRoleInAdminTest -->
+        <test-method is-config="true" signature="configAM()[pri:0, instance:com.orange.hrm.addemptest.AddEmployeeTest@8297b3a]" started-at="2026-02-02T19:09:03 IST" name="configAM" finished-at="2026-02-02T19:09:06 IST" duration-ms="2915" status="PASS">
+          <reporter-output>
+            <line>
+              <![CDATA[==Logout of the application==]]>
+            </line>
+          </reporter-output>
+        </test-method> <!-- configAM -->
+        <test-method is-config="true" signature="configBM()[pri:0, instance:com.orange.hrm.addemptest.AddEmployeeTest@8297b3a]" started-at="2026-02-02T19:09:06 IST" name="configBM" finished-at="2026-02-02T19:09:09 IST" duration-ms="3114" status="PASS">
+          <reporter-output>
+            <line>
+              <![CDATA[==Login to the application==]]>
+            </line>
+          </reporter-output>
+        </test-method> <!-- configBM -->
+        <test-method signature="addEmployeeInAdminTest()[pri:3, instance:com.orange.hrm.addemptest.AddEmployeeTest@8297b3a]" started-at="2026-02-02T19:09:09 IST" name="addEmployeeInAdminTest" finished-at="2026-02-02T19:09:35 IST" duration-ms="26006" status="PASS">
+          <reporter-output>
+            <line>
+              <![CDATA[====<addEmployeeInAdminTest>==SUCCESS==]]>
+            </line>
+          </reporter-output>
+        </test-method> <!-- addEmployeeInAdminTest -->
+        <test-method is-config="true" signature="configAM()[pri:0, instance:com.orange.hrm.addemptest.AddEmployeeTest@8297b3a]" started-at="2026-02-02T19:09:35 IST" name="configAM" finished-at="2026-02-02T19:09:38 IST" duration-ms="3441" status="PASS">
+          <reporter-output>
+            <line>
+              <![CDATA[==Logout of the application==]]>
+            </line>
+          </reporter-output>
+        </test-method> <!-- configAM -->
+        <test-method is-config="true" signature="configAC()[pri:0, instance:com.orange.hrm.addemptest.AddEmployeeTest@8297b3a]" started-at="2026-02-02T19:09:38 IST" name="configAC" finished-at="2026-02-02T19:09:39 IST" duration-ms="387" status="PASS">
+          <reporter-output>
+            <line>
+              <![CDATA[==Close the Browser==]]>
+            </line>
+          </reporter-output>
+        </test-method> <!-- configAC -->
+        <test-method is-config="true" signature="configAT()[pri:0, instance:com.orange.hrm.addemptest.AddEmployeeTest@8297b3a]" started-at="2026-02-02T19:12:54 IST" name="configAT" finished-at="2026-02-02T19:12:54 IST" duration-ms="0" status="PASS">
+          <reporter-output>
+            <line>
+              <![CDATA[==Post Conditions==]]>
+            </line>
+          </reporter-output>
+        </test-method> <!-- configAT -->
+        <test-method is-config="true" signature="configAS()[pri:0, instance:com.orange.hrm.addemptest.AddEmployeeTest@8297b3a]" started-at="2026-02-02T19:12:54 IST" name="configAS" finished-at="2026-02-02T19:12:54 IST" duration-ms="0" status="PASS">
+          <reporter-output>
+            <line>
+              <![CDATA[==Close the DB, Report Backup==]]>
+            </line>
+          </reporter-output>
+        </test-method> <!-- configAS -->
+      </class> <!-- com.orange.hrm.addemptest.AddEmployeeTest -->
+    </test> <!-- Test -->
+  </suite> <!-- Suite -->
+</testng-results>

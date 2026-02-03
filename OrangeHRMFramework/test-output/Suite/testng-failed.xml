@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+<suite name="Failed suite [Suite]" guice-stage="DEVELOPMENT">
+  <listeners>
+    <listener class-name="com.orange.hrm.listenerutility.ListenerImplementation"/>
+  </listeners>
+  <test thread-count="5" name="Test(failed)">
+    <classes>
+      <class name="com.orange.hrm.addemptest.AddEmployeeTest">
+        <methods>
+          <include name="configBS"/>
+          <include name="configBC"/>
+          <include name="configAT"/>
+          <include name="configAC"/>
+          <include name="configBT"/>
+          <include name="configAS"/>
+          <include name="configAM"/>
+          <include name="addEmployeeInPIMAssignedUserRoleInAdminTest"/>
+          <include name="configBM"/>
+        </methods>
+      </class> <!-- com.orange.hrm.addemptest.AddEmployeeTest -->
+      <class name="com.orange.hrm.recruitmenttest.AddInRecruitmentTest">
+        <methods>
+          <include name="configBC"/>
+          <include name="configBS"/>
+          <include name="configAT"/>
+          <include name="configBT"/>
+          <include name="configAS"/>
+          <include name="configAC"/>
+          <include name="configAM"/>
+          <include name="addVacancyInRecruitmentTest"/>
+          <include name="configBM"/>
+        </methods>
+      </class> <!-- com.orange.hrm.recruitmenttest.AddInRecruitmentTest -->
+    </classes>
+  </test> <!-- Test(failed) -->
+</suite> <!-- Failed suite [Suite] -->
